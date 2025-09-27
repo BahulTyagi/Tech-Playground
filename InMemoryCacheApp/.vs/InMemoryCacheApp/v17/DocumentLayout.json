@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Git\\MicroServ\\InMemoryCacheApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\controllers\\cachecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\controllers\\cachecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|d:\\git\\microserv\\inmemorycacheapp\\inmemorycacheapp\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CACD153B-9B48-479D-B717-B47928D47E23}|InMemoryCacheApp\\InMemoryCacheApp.csproj|solutionrelative:inmemorycacheapp\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "InMemoryCacheApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T15:36:24.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Services\\UserService.cs",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Services\\UserService.cs",
+              "RelativeToolTip": "InMemoryCacheApp\\Services\\UserService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAA8wF0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:32:08.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Services\\IUserService.cs",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Services\\IUserService.cs",
+              "RelativeToolTip": "InMemoryCacheApp\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:31:40.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "InMemoryCacheApp\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:27:40.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CacheController.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Controllers\\CacheController.cs",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Controllers\\CacheController.cs",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Controllers\\CacheController.cs",
+              "RelativeToolTip": "InMemoryCacheApp\\Controllers\\CacheController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:28:26.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\appsettings.json",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\appsettings.json",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\appsettings.json",
+              "RelativeToolTip": "InMemoryCacheApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T15:26:20.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Models\\Product.cs",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Models\\Product.cs",
+              "RelativeToolTip": "InMemoryCacheApp\\Models\\Product.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:29:29.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Program.cs",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Program.cs",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Program.cs",
+              "RelativeToolTip": "InMemoryCacheApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:26:15.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "InMemoryCacheApp\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T15:20:01.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Services\\ProductService.cs",
+              "RelativeToolTip": "InMemoryCacheApp\\Services\\ProductService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwLEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:55:04.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "InMemoryCacheApp\\Services\\IProductService.cs",
+              "ToolTip": "D:\\Git\\MicroServ\\InMemoryCacheApp\\InMemoryCacheApp\\Services\\IProductService.cs",
+              "RelativeToolTip": "InMemoryCacheApp\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T14:49:55.709Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
