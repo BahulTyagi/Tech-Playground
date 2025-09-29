@@ -11,6 +11,14 @@
       "RelativeMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|solutionrelative:rediscachedemoapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|d:\\git\\handson\\rediscachedemoapp\\rediscachedemoapp\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|solutionrelative:rediscachedemoapp\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|d:\\git\\handson\\rediscachedemoapp\\rediscachedemoapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|solutionrelative:rediscachedemoapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|d:\\git\\handson\\rediscachedemoapp\\rediscachedemoapp\\rediscachedemoapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|solutionrelative:rediscachedemoapp\\rediscachedemoapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
@@ -51,14 +59,6 @@
       "RelativeMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|solutionrelative:rediscachedemoapp\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|d:\\git\\handson\\rediscachedemoapp\\rediscachedemoapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|solutionrelative:rediscachedemoapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|d:\\git\\handson\\rediscachedemoapp\\rediscachedemoapp\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|solutionrelative:rediscachedemoapp\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|d:\\git\\handson\\rediscachedemoapp\\rediscachedemoapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A54E1AA1-BFA5-40E0-B2BD-E3EE3F4F9F0F}|RedisCacheDemoApp\\RedisCacheDemoApp.csproj|solutionrelative:rediscachedemoapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -74,34 +74,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "docker-compose.yml",
-              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\docker-compose.yml",
-              "RelativeDocumentMoniker": "RedisCacheDemoApp\\docker-compose.yml",
-              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\docker-compose.yml",
-              "RelativeToolTip": "RedisCacheDemoApp\\docker-compose.yml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2025-09-28T09:47:00.878Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "RedisCacheDemoApp\\appsettings.Development.json",
-              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\appsettings.Development.json",
-              "RelativeToolTip": "RedisCacheDemoApp\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-28T09:44:24.065Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -117,20 +91,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "SessionsController.cs",
-              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Controllers\\SessionsController.cs",
-              "RelativeDocumentMoniker": "RedisCacheDemoApp\\Controllers\\SessionsController.cs",
-              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Controllers\\SessionsController.cs",
-              "RelativeToolTip": "RedisCacheDemoApp\\Controllers\\SessionsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-28T09:42:21.562Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "UsersController.cs",
               "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "RedisCacheDemoApp\\Controllers\\UsersController.cs",
@@ -143,7 +104,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "RedisCacheDemoApp",
               "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\RedisCacheDemoApp.csproj",
               "RelativeDocumentMoniker": "RedisCacheDemoApp\\RedisCacheDemoApp.csproj",
@@ -162,14 +123,79 @@
               "RelativeDocumentMoniker": "RedisCacheDemoApp\\Controllers\\ProductsController.cs",
               "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Controllers\\ProductsController.cs",
               "RelativeToolTip": "RedisCacheDemoApp\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwAIAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBYAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-28T09:39:47.959Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "RedisCacheDemoApp\\Services\\IProductService.cs",
+              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\IProductService.cs",
+              "RelativeToolTip": "RedisCacheDemoApp\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:33:38.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "RedisCacheDemoApp\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\ProductService.cs",
+              "RelativeToolTip": "RedisCacheDemoApp\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:33:41.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SessionsController.cs",
+              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Controllers\\SessionsController.cs",
+              "RelativeDocumentMoniker": "RedisCacheDemoApp\\Controllers\\SessionsController.cs",
+              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Controllers\\SessionsController.cs",
+              "RelativeToolTip": "RedisCacheDemoApp\\Controllers\\SessionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:42:21.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "RedisCacheDemoApp\\appsettings.Development.json",
+              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\appsettings.Development.json",
+              "RelativeToolTip": "RedisCacheDemoApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T09:44:24.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\docker-compose.yml",
+              "RelativeDocumentMoniker": "RedisCacheDemoApp\\docker-compose.yml",
+              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\docker-compose.yml",
+              "RelativeToolTip": "RedisCacheDemoApp\\docker-compose.yml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-09-28T09:47:00.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\appsettings.json",
               "RelativeDocumentMoniker": "RedisCacheDemoApp\\appsettings.json",
@@ -182,7 +208,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "SessionService.cs",
               "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\SessionService.cs",
               "RelativeDocumentMoniker": "RedisCacheDemoApp\\Services\\SessionService.cs",
@@ -195,7 +221,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "ISessionService.cs",
               "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\ISessionService.cs",
               "RelativeDocumentMoniker": "RedisCacheDemoApp\\Services\\ISessionService.cs",
@@ -208,7 +234,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "UserService.cs",
               "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\UserService.cs",
               "RelativeDocumentMoniker": "RedisCacheDemoApp\\Services\\UserService.cs",
@@ -221,7 +247,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "IUserService.cs",
               "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\IUserService.cs",
               "RelativeDocumentMoniker": "RedisCacheDemoApp\\Services\\IUserService.cs",
@@ -230,32 +256,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-28T09:34:56.258Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "RedisCacheDemoApp\\Services\\ProductService.cs",
-              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\ProductService.cs",
-              "RelativeToolTip": "RedisCacheDemoApp\\Services\\ProductService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-28T09:33:41.005Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "IProductService.cs",
-              "DocumentMoniker": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\IProductService.cs",
-              "RelativeDocumentMoniker": "RedisCacheDemoApp\\Services\\IProductService.cs",
-              "ToolTip": "D:\\Git\\HandsOn\\RedisCacheDemoApp\\RedisCacheDemoApp\\Services\\IProductService.cs",
-              "RelativeToolTip": "RedisCacheDemoApp\\Services\\IProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-28T09:33:38.785Z",
               "EditorCaption": ""
             },
             {

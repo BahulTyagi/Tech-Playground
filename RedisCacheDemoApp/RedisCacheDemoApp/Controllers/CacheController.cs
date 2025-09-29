@@ -38,7 +38,7 @@ namespace RedisCacheDemoApp.Controllers
 
             return Ok(new
             {
-                Message = $"Item added to Redis cache with key '{request.Key}'",
+                Message = $"Item added to Redis cache key '{request.Key}'",
                 Key = request.Key,
                 Value = request.Value,
                 AbsoluteExpiration = request.AbsoluteExpirationMinutes > 0

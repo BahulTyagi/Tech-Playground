@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RedisCacheDemoApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+51324ef301738717037b200b37f6907cd3b8577b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3787590bd4f62f2fd6356136a859b25f223498a1")]
 [assembly: System.Reflection.AssemblyProductAttribute("RedisCacheDemoApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RedisCacheDemoApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
